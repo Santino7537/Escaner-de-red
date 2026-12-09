@@ -1,4 +1,4 @@
-# Actividad14_Escaner-de-Red
+# Escaner-de-Red
 Este repositorio será utilizado para hacer la Actividad 14 de Redes
 ## Martes 05/08
 Se investigó como utilizar C#, y posteriormente se hizo una pequeña interfaz que todavia no cumple todas las funciones que el trabajo pide.
@@ -11,8 +11,6 @@ Se investigó más a fondo sobre como ejecutar los comandos de cmd sobre C# con 
 Además, se trabajó sobre los métodos comentados del Lunes 11/08, y se agregó una nueva vlase que sirve para guardar los resultados de un escaneo de IP.
 ## Lunes 18/08
 Se terminó la aplicación, cumpliendo todos los requisitos del trabajo práctico en cuanto a la parte del programa, solucionando varios errores, añadiendo y eliminando clases, agregando nuevos métodos, y optimizando partes del código en el proceso. Se añadieron 2 pdf al repositorio, uno es el manual para el usuario así sabe utilizar la aplicación, y el otro es la documentación del desarrollo.
-## Jueves 25/08
-Solamente se agregó un botón.
 ## Lunes 29/09
 Se agregó una clase para comparar distintos tipos de IPs, que son resultado del comando "netstat". Se agregó una vista la cuál está programada
 para ejecutar y mostrar el resultado de un netstat con las posibles flags -a, -n, y -o. Se modificó el controlador para que pueda ejecutar el
